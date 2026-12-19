@@ -60,6 +60,7 @@
     <button id="playBtn">Toque para reproduzir</button>
     <p>Me deem ideias do que fazer com esse site!</p>
     <p>E-mail: pirin2b@aol.com</p>
+    <img src="icon.png" alt="El Gato Sherex">
     
 <script>
     const video = document.getElementById("meuVideo");
@@ -75,13 +76,10 @@
                 video.webkitEnterFullscreen();
             }
             botao.style.display = "none";
-
-        } catch (erro) {
-            console.error("Erro ao reproduzir vídeo:", erro);
+        } catch (e) {
+            console.error("Erro ao reproduzir vídeo:", e);
         }
     });
 </script>
-
-
 </body>
 </html>
